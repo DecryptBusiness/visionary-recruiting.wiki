@@ -1,0 +1,1 @@
+DAO Stack: https://medium.com/daostack/an-explanation-of-daostack-in-fairly-simple-terms-1956e26b374
